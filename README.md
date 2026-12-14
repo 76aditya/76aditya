@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
  IT undergrad @ IIEST, Shibpur  
  Full-Stack Developer | Java | Spring Boot | React  
  Interested in Backend Engineering, Open Source & System Design.
